@@ -1,0 +1,27 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    width: 400px;
+    margin: 400px auto;
+    background-color: antiquewhite;
+    padding: 20px;
+    border-radius: 10px;
+}
+input,select,button{
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    font-size: 16px;
+}
+button:hover{
+    background-color: aliceblue;
+    box-shadow: beige;
+
+}
+.main{
+    box-shadow: black;  
+    background-color: rgb(233, 192, 192);
+    padding: 80px;
+    width: 240px;
+    border-radius: 10px;
+    padding-right: 140px;
+}
